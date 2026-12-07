@@ -141,8 +141,10 @@ impl BrandIdentity {
             "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'>\
             <path d='M10,10 L90,10 L50,50 L90,90 L10,90 Z' fill='{}' stroke='{}' stroke-width='2'/>\
             </svg>",
-            self.get_color("primary").map_or_else(|| "#6366f1", |c| &c.hex),
-            self.get_color("foreground").map_or_else(|| "#ffffff", |c| &c.hex)
+            self.get_color("primary")
+                .map_or_else(|| "#6366f1", |c| &c.hex),
+            self.get_color("foreground")
+                .map_or_else(|| "#ffffff", |c| &c.hex)
         )
     }
 }
@@ -220,7 +222,10 @@ mod tests {
             variant: ColorVariant::Primary,
         };
         brand.add_color(color.clone()).unwrap();
-        assert_eq!(brand.add_color(color), Err(BrandError::Duplicate("primary".to_string())));
+        assert_eq!(
+            brand.add_color(color),
+            Err(BrandError::Duplicate("primary".to_string()))
+        );
     }
 
     #[test]
