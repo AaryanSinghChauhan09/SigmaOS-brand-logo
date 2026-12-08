@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-brand-logo: brand identity and logo model.
 //!
 //! Models brand assets, color schemes, typography, logo variants,
