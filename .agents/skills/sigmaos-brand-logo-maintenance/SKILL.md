@@ -1,6 +1,6 @@
 ---
 name: sigmaos-brand-logo-maintenance
-description: Maintain SigmaOS-brand-logo (system): SigmaOS brand logo & identity assets
+description: "Maintain SigmaOS-brand-logo (system): SigmaOS brand logo & identity assets"
 ---
 
 # SigmaOS-brand-logo Maintenance & Parity Skill
