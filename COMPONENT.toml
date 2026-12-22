@@ -5,5 +5,9 @@ description = "SigmaOS brand logo & identity assets"
 contracts = ['brand-identity-assets', 'svg-emblems', 'distro-logo-pack']
 upstream_inspirations = ['https://github.com/linuxmint/brand-logo']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
