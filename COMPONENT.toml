@@ -2,6 +2,7 @@
 name = "SigmaOS-brand-logo"
 tier = 4
 description = "SigmaOS brand logo & identity assets"
+license = "GPL-3.0-or-later"
 contracts = ['brand-identity-assets', 'svg-emblems', 'distro-logo-pack']
 upstream_inspirations = ['https://github.com/linuxmint/brand-logo']
 
