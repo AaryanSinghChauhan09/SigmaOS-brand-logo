@@ -1,10 +1,10 @@
 # SigmaOS-brand-logo
 
-SigmaOS brand logo & identity assets
+Brand logo & identity assets
 
 ## Overview
 
-`SigmaOS-brand-logo` — SigmaOS brand logo & identity assets. It follows the fleet-wide
+`SigmaOS-brand-logo` — Brand logo & identity assets. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

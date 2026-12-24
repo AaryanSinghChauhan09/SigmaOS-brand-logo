@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-brand-logo
-- **Description:** SigmaOS brand logo & identity assets
+- **Description:** Brand logo & identity assets
 - **Implementation:** Rust — 2 source file(s), ~330 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 3

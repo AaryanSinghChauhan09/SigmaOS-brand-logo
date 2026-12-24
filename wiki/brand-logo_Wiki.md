@@ -1,6 +1,6 @@
 # SigmaOS-brand-logo Component Wiki
 
-SigmaOS brand logo & identity assets
+Brand logo & identity assets
 
 ## Component contract
 

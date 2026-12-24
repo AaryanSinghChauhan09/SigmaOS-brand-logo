@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-brand-logo` code, tests, manifests, o
 |-------|-------|
 | **Name** | `SigmaOS-brand-logo` |
 | **Kebab** | `brand-logo` |
-| **Description** | SigmaOS brand logo & identity assets |
+| **Description** | Brand logo & identity assets |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

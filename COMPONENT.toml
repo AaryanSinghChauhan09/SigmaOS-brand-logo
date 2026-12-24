@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-brand-logo"
 tier = 4
-description = "SigmaOS brand logo & identity assets"
+description = "Brand logo & identity assets"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['brand-identity-assets', 'svg-emblems', 'distro-logo-pack']

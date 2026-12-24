@@ -1,6 +1,6 @@
 # SigmaOS-brand-logo
 
-- **Description:** SigmaOS brand logo & identity assets
+- **Description:** Brand logo & identity assets
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~330 non-empty LOC
 - **Tests:** inline/unit tests detected

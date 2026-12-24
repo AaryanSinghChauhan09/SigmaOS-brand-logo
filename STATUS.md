@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS brand logo & identity assets
+- **Description:** Brand logo & identity assets
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-brand-logo` · Version `0.1.0` · Kind `brand_logo` · Category `Desktop/UI`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
