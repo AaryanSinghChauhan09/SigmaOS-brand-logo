@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [brand-logo_Wiki](brand-logo_Wiki.md) — SigmaOS-brand-logo Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-brand-logo — Development Plan
 
 ## Fleet
 
